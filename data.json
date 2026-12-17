@@ -1,13 +1,13 @@
 {
-    "last_update": "17/12/2026 16:11",
+    "last_update": "17/12/2026 20:53",
     "data": [
         {
             "ticker": "LOIL.MI",
             "nome": "2x Long Oil",
             "categoria": "COMMODITIES",
-            "price": 20.65,
-            "kama_v": 22.479,
-            "kama_l": 20.711,
+            "price": 20.885,
+            "kama_v": 22.488,
+            "kama_l": 20.719,
             "status": "WAIT",
             "signal_date": "17/12/2026",
             "history": {
@@ -191,7 +191,7 @@
                     18.89,
                     18.19,
                     19.32,
-                    20.65
+                    20.89
                 ],
                 "kv": [
                     17.8,
@@ -373,7 +373,7 @@
                     23.03,
                     22.67,
                     22.52,
-                    22.48
+                    22.49
                 ],
                 "kl": [
                     17.92,
@@ -555,7 +555,7 @@
                     21.91,
                     20.91,
                     20.71,
-                    20.71
+                    20.72
                 ],
                 "dates": [
                     "09/04",
@@ -745,9 +745,9 @@
             "ticker": "SOIL.MI",
             "nome": "2x Short Oil",
             "categoria": "COMMODITIES",
-            "price": 7.545,
-            "kama_v": 7.198,
-            "kama_l": 7.603,
+            "price": 7.51,
+            "kama_v": 7.196,
+            "kama_l": 7.602,
             "status": "WAIT",
             "signal_date": "17/12/2026",
             "history": {
@@ -931,7 +931,7 @@
                     7.88,
                     8.02,
                     7.87,
-                    7.55
+                    7.51
                 ],
                 "kv": [
                     9.19,
@@ -1485,9 +1485,9 @@
             "ticker": "LWEA.MI",
             "nome": "2x Long Wheat",
             "categoria": "COMMODITIES",
-            "price": 2.138,
+            "price": 2.136,
             "kama_v": 2.601,
-            "kama_l": 2.303,
+            "kama_l": 2.302,
             "status": "WAIT",
             "signal_date": "17/12/2026",
             "history": {
@@ -2225,9 +2225,9 @@
             "ticker": "3TYL.MI",
             "nome": "3x Long US 10Y",
             "categoria": "BONDS",
-            "price": 63.65,
-            "kama_v": 62.021,
-            "kama_l": 63.915,
+            "price": 63.53,
+            "kama_v": 62.012,
+            "kama_l": 63.908,
             "status": "WAIT",
             "signal_date": "17/12/2026",
             "history": {
@@ -2411,7 +2411,7 @@
                     64.38,
                     64.62,
                     65.08,
-                    63.65
+                    63.53
                 ],
                 "kv": [
                     64.73,
@@ -2593,7 +2593,7 @@
                     61.32,
                     61.62,
                     61.96,
-                    62.02
+                    62.01
                 ],
                 "kl": [
                     64.81,
@@ -2775,7 +2775,7 @@
                     62.57,
                     63.26,
                     63.94,
-                    63.92
+                    63.91
                 ],
                 "dates": [
                     "09/04",
@@ -5185,9 +5185,9 @@
             "ticker": "2OIG.MI",
             "nome": "2x Long Oil Gas",
             "categoria": "COMMODITIES",
-            "price": 3.458,
+            "price": 3.453,
             "kama_v": 3.278,
-            "kama_l": 3.406,
+            "kama_l": 3.405,
             "status": "WAIT",
             "signal_date": "17/12/2026",
             "history": {
@@ -5371,7 +5371,7 @@
                     3.46,
                     3.61,
                     3.62,
-                    3.46
+                    3.45
                 ],
                 "kv": [
                     3.96,
@@ -5735,7 +5735,7 @@
                     3.22,
                     3.29,
                     3.4,
-                    3.41
+                    3.4
                 ],
                 "dates": [
                     "09/04",
@@ -7405,9 +7405,9 @@
             "ticker": "3EDF.MI",
             "nome": "3x Long EuroStoxx",
             "categoria": "INDICI LEVA",
-            "price": 28.7,
-            "kama_v": 29.634,
-            "kama_l": 30.01,
+            "price": 29.08,
+            "kama_v": 29.642,
+            "kama_l": 30.024,
             "status": "SELL",
             "signal_date": "17/12/2026",
             "history": {
@@ -7591,7 +7591,7 @@
                     31.16,
                     31.31,
                     31.31,
-                    28.7
+                    29.08
                 ],
                 "kv": [
                     31.65,
@@ -7773,7 +7773,7 @@
                     29.5,
                     29.59,
                     29.65,
-                    29.63
+                    29.64
                 ],
                 "kl": [
                     30.82,
@@ -7955,7 +7955,7 @@
                     29.69,
                     29.92,
                     30.04,
-                    30.01
+                    30.02
                 ],
                 "dates": [
                     "09/04",
@@ -8145,9 +8145,9 @@
             "ticker": "3SIS.MI",
             "nome": "3x Short Silver",
             "categoria": "COMMODITIES",
-            "price": 45.11,
-            "kama_v": 36.816,
-            "kama_l": 45.139,
+            "price": 45.53,
+            "kama_v": 36.836,
+            "kama_l": 45.158,
             "status": "WAIT",
             "signal_date": "17/12/2026",
             "history": {
@@ -8331,7 +8331,7 @@
                     49.97,
                     46.49,
                     51.64,
-                    45.11
+                    45.53
                 ],
                 "kv": [
                     0.01,
@@ -8513,7 +8513,7 @@
                     36.16,
                     36.26,
                     36.63,
-                    36.82
+                    36.84
                 ],
                 "kl": [
                     0.01,
@@ -8695,7 +8695,7 @@
                     44.82,
                     44.83,
                     45.14,
-                    45.14
+                    45.16
                 ],
                 "dates": [
                     "09/04",
@@ -8885,9 +8885,9 @@
             "ticker": "3SIL.MI",
             "nome": "3x Long Silver",
             "categoria": "COMMODITIES",
-            "price": 1.865,
-            "kama_v": 3.907,
-            "kama_l": 2.077,
+            "price": 1.85,
+            "kama_v": 3.904,
+            "kama_l": 2.075,
             "status": "WAIT",
             "signal_date": "17/12/2026",
             "history": {
@@ -9071,7 +9071,7 @@
                     1.73,
                     1.83,
                     1.65,
-                    1.86
+                    1.85
                 ],
                 "kv": [
                     134.73,
@@ -9253,7 +9253,7 @@
                     4.06,
                     4.03,
                     3.97,
-                    3.91
+                    3.9
                 ],
                 "kl": [
                     138.5,
@@ -9625,9 +9625,9 @@
             "ticker": "LSIL.MI",
             "nome": "2x Long Silver",
             "categoria": "COMMODITIES",
-            "price": 5.344,
-            "kama_v": 7.32,
-            "kama_l": 5.63,
+            "price": 5.317,
+            "kama_v": 7.317,
+            "kama_l": 5.626,
             "status": "WAIT",
             "signal_date": "17/12/2026",
             "history": {
@@ -9811,7 +9811,7 @@
                     5.06,
                     5.28,
                     4.94,
-                    5.34
+                    5.32
                 ],
                 "kv": [
                     15.9,
@@ -10365,9 +10365,9 @@
             "ticker": "SSIL.MI",
             "nome": "2x Short Silver",
             "categoria": "COMMODITIES",
-            "price": 2.708,
-            "kama_v": 2.396,
-            "kama_l": 2.649,
+            "price": 2.718,
+            "kama_v": 2.397,
+            "kama_l": 2.65,
             "status": "WAIT",
             "signal_date": "17/12/2026",
             "history": {
@@ -10551,7 +10551,7 @@
                     2.78,
                     2.72,
                     2.84,
-                    2.71
+                    2.72
                 ],
                 "kv": [
                     1.75,
@@ -11105,8 +11105,8 @@
             "ticker": "VIXL.MI",
             "nome": "2x Long VIX",
             "categoria": "VOLATILIT\u00c0",
-            "price": 0.634,
-            "kama_v": 0.694,
+            "price": 0.618,
+            "kama_v": 0.693,
             "kama_l": 0.714,
             "status": "SELL",
             "signal_date": "17/12/2026",
@@ -11291,7 +11291,7 @@
                     0.69,
                     0.76,
                     0.8,
-                    0.63
+                    0.62
                 ],
                 "kv": [
                     3.31,
@@ -11845,9 +11845,9 @@
             "ticker": "3USS.MI",
             "nome": "3x Short S&P 500",
             "categoria": "INDICI LEVA",
-            "price": 7.544,
-            "kama_v": 6.948,
-            "kama_l": 7.757,
+            "price": 7.472,
+            "kama_v": 6.945,
+            "kama_l": 7.755,
             "status": "WAIT",
             "signal_date": "17/12/2026",
             "history": {
@@ -12031,7 +12031,7 @@
                     7.77,
                     8.12,
                     8.41,
-                    7.54
+                    7.47
                 ],
                 "kv": [
                     9.59,
@@ -12213,7 +12213,7 @@
                     6.65,
                     6.78,
                     6.93,
-                    6.95
+                    6.94
                 ],
                 "kl": [
                     9.69,
@@ -12585,9 +12585,9 @@
             "ticker": "3USL.MI",
             "nome": "3x Long S&P 500",
             "categoria": "INDICI LEVA",
-            "price": 132.17,
-            "kama_v": 145.203,
-            "kama_l": 130.419,
+            "price": 133.16,
+            "kama_v": 145.264,
+            "kama_l": 130.464,
             "status": "WAIT",
             "signal_date": "17/12/2026",
             "history": {
@@ -12771,7 +12771,7 @@
                     128.45,
                     122.17,
                     119.78,
-                    132.17
+                    133.16
                 ],
                 "kv": [
                     106.99,
@@ -12953,7 +12953,7 @@
                     150.6,
                     148.14,
                     145.62,
-                    145.2
+                    145.26
                 ],
                 "kl": [
                     105.46,
@@ -13135,7 +13135,7 @@
                     141.88,
                     135.54,
                     130.28,
-                    130.42
+                    130.46
                 ],
                 "dates": [
                     "09/04",
@@ -13325,9 +13325,9 @@
             "ticker": "LPLA.MI",
             "nome": "2x Long Platinum",
             "categoria": "COMMODITIES",
-            "price": 1.588,
-            "kama_v": 1.932,
-            "kama_l": 1.603,
+            "price": 1.571,
+            "kama_v": 1.93,
+            "kama_l": 1.602,
             "status": "WAIT",
             "signal_date": "17/12/2026",
             "history": {
@@ -13511,7 +13511,7 @@
                     1.5,
                     1.55,
                     1.45,
-                    1.59
+                    1.57
                 ],
                 "kv": [
                     3.53,
@@ -14065,9 +14065,9 @@
             "ticker": "LNIK.MI",
             "nome": "2x Long Nickel",
             "categoria": "COMMODITIES",
-            "price": 10.524,
-            "kama_v": 11.38,
-            "kama_l": 10.772,
+            "price": 10.49,
+            "kama_v": 11.375,
+            "kama_l": 10.761,
             "status": "WAIT",
             "signal_date": "17/12/2026",
             "history": {
@@ -14251,7 +14251,7 @@
                     10.41,
                     10.41,
                     10.41,
-                    10.52
+                    10.49
                 ],
                 "kv": [
                     13.76,
@@ -14615,7 +14615,7 @@
                     11.16,
                     10.96,
                     10.82,
-                    10.77
+                    10.76
                 ],
                 "dates": [
                     "09/04",
@@ -14805,9 +14805,9 @@
             "ticker": "SNIK.MI",
             "nome": "2x Short Nickel",
             "categoria": "COMMODITIES",
-            "price": 6.552,
-            "kama_v": 6.318,
-            "kama_l": 6.502,
+            "price": 6.596,
+            "kama_v": 6.323,
+            "kama_l": 6.522,
             "status": "WAIT",
             "signal_date": "17/12/2026",
             "history": {
@@ -14991,7 +14991,7 @@
                     6.48,
                     6.48,
                     6.48,
-                    6.55
+                    6.6
                 ],
                 "kv": [
                     5.27,
@@ -15355,7 +15355,7 @@
                     6.42,
                     6.45,
                     6.46,
-                    6.5
+                    6.52
                 ],
                 "dates": [
                     "09/04",
@@ -15545,7 +15545,7 @@
             "ticker": "3NGL.MI",
             "nome": "3x Long Nat Gas",
             "categoria": "COMMODITIES",
-            "price": 0.407,
+            "price": 0.409,
             "kama_v": 0.487,
             "kama_l": 0.448,
             "status": "WAIT",
@@ -16285,7 +16285,7 @@
             "ticker": "LNGA.MI",
             "nome": "2x Long Nat Gas",
             "categoria": "COMMODITIES",
-            "price": 0.008,
+            "price": 0.009,
             "kama_v": 0.009,
             "kama_l": 0.009,
             "status": "WAIT",
@@ -17025,9 +17025,9 @@
             "ticker": "SNGA.MI",
             "nome": "2x Short Nat Gas",
             "categoria": "COMMODITIES",
-            "price": 590.0,
-            "kama_v": 551.079,
-            "kama_l": 565.308,
+            "price": 584.6,
+            "kama_v": 550.899,
+            "kama_l": 565.038,
             "status": "WAIT",
             "signal_date": "17/12/2026",
             "history": {
@@ -17211,7 +17211,7 @@
                     557.4,
                     555.0,
                     563.57,
-                    590.0
+                    584.6
                 ],
                 "kv": [
                     423.76,
@@ -17393,7 +17393,7 @@
                     550.09,
                     550.16,
                     550.42,
-                    551.08
+                    550.9
                 ],
                 "kl": [
                     427.88,
@@ -17575,7 +17575,7 @@
                     564.92,
                     564.77,
                     564.73,
-                    565.31
+                    565.04
                 ],
                 "dates": [
                     "09/04",
@@ -17765,7 +17765,7 @@
             "ticker": "QQQS.MI",
             "nome": "3x Short Nasdaq",
             "categoria": "INDICI LEVA",
-            "price": 1.747,
+            "price": 1.722,
             "kama_v": 1.678,
             "kama_l": 1.815,
             "status": "WAIT",
@@ -17951,7 +17951,7 @@
                     1.89,
                     1.98,
                     2.04,
-                    1.75
+                    1.72
                 ],
                 "kv": [
                     2.91,
@@ -18505,9 +18505,9 @@
             "ticker": "QQQ3.MI",
             "nome": "3x Long Nasdaq",
             "categoria": "INDICI LEVA",
-            "price": 270.17,
-            "kama_v": 308.513,
-            "kama_l": 269.826,
+            "price": 273.76,
+            "kama_v": 308.658,
+            "kama_l": 269.897,
             "status": "WAIT",
             "signal_date": "17/12/2026",
             "history": {
@@ -18691,7 +18691,7 @@
                     249.86,
                     240.82,
                     235.94,
-                    270.17
+                    273.76
                 ],
                 "kv": [
                     219.89,
@@ -18873,7 +18873,7 @@
                     315.84,
                     312.61,
                     309.22,
-                    308.51
+                    308.66
                 ],
                 "kl": [
                     213.58,
@@ -19055,7 +19055,7 @@
                     279.39,
                     274.7,
                     269.82,
-                    269.83
+                    269.9
                 ],
                 "dates": [
                     "09/04",
@@ -19245,9 +19245,9 @@
             "ticker": "3GOS.MI",
             "nome": "3x Short Gold",
             "categoria": "COMMODITIES",
-            "price": 2.073,
-            "kama_v": 1.797,
-            "kama_l": 1.993,
+            "price": 2.059,
+            "kama_v": 1.796,
+            "kama_l": 1.992,
             "status": "WAIT",
             "signal_date": "17/12/2026",
             "history": {
@@ -19431,7 +19431,7 @@
                     2.07,
                     2.03,
                     2.17,
-                    2.07
+                    2.06
                 ],
                 "kv": [
                     1.3,
@@ -19985,9 +19985,9 @@
             "ticker": "3GOL.MI",
             "nome": "3x Long Gold",
             "categoria": "COMMODITIES",
-            "price": 77.6,
-            "kama_v": 93.165,
-            "kama_l": 80.348,
+            "price": 77.58,
+            "kama_v": 93.163,
+            "kama_l": 80.346,
             "status": "WAIT",
             "signal_date": "17/12/2026",
             "history": {
@@ -20171,7 +20171,7 @@
                     77.28,
                     79.1,
                     74.35,
-                    77.6
+                    77.58
                 ],
                 "kv": [
                     161.04,
@@ -20353,7 +20353,7 @@
                     94.21,
                     93.78,
                     93.54,
-                    93.17
+                    93.16
                 ],
                 "kl": [
                     168.09,
@@ -20725,9 +20725,9 @@
             "ticker": "LBUL.MI",
             "nome": "2x Long Gold",
             "categoria": "COMMODITIES",
-            "price": 123.0,
-            "kama_v": 134.367,
-            "kama_l": 124.019,
+            "price": 122.16,
+            "kama_v": 134.302,
+            "kama_l": 123.968,
             "status": "WAIT",
             "signal_date": "17/12/2026",
             "history": {
@@ -20911,7 +20911,7 @@
                     121.63,
                     123.4,
                     118.82,
-                    123.0
+                    122.16
                 ],
                 "kv": [
                     181.47,
@@ -21093,7 +21093,7 @@
                     135.13,
                     134.75,
                     134.59,
-                    134.37
+                    134.3
                 ],
                 "kl": [
                     187.56,
@@ -21275,7 +21275,7 @@
                     124.14,
                     124.08,
                     124.05,
-                    124.02
+                    123.97
                 ],
                 "dates": [
                     "09/04",
@@ -21465,9 +21465,9 @@
             "ticker": "SBUL.MI",
             "nome": "2x Short Gold",
             "categoria": "COMMODITIES",
-            "price": 8.721,
-            "kama_v": 8.08,
-            "kama_l": 8.532,
+            "price": 8.712,
+            "kama_v": 8.079,
+            "kama_l": 8.531,
             "status": "WAIT",
             "signal_date": "17/12/2026",
             "history": {
@@ -21651,7 +21651,7 @@
                     8.7,
                     8.63,
                     8.88,
-                    8.72
+                    8.71
                 ],
                 "kv": [
                     6.69,
@@ -22205,9 +22205,9 @@
             "ticker": "3ITL.MI",
             "nome": "3x Long FTSE MIB",
             "categoria": "INDICI LEVA",
-            "price": 466.03,
-            "kama_v": 495.082,
-            "kama_l": 470.829,
+            "price": 467.01,
+            "kama_v": 495.124,
+            "kama_l": 470.879,
             "status": "WAIT",
             "signal_date": "17/12/2026",
             "history": {
@@ -22391,7 +22391,7 @@
                     469.31,
                     452.28,
                     440.59,
-                    466.03
+                    467.01
                 ],
                 "kv": [
                     339.61,
@@ -22573,7 +22573,7 @@
                     500.66,
                     499.03,
                     495.75,
-                    495.08
+                    495.12
                 ],
                 "kl": [
                     366.16,
@@ -22755,7 +22755,7 @@
                     479.94,
                     477.65,
                     471.04,
-                    470.83
+                    470.88
                 ],
                 "dates": [
                     "09/04",
@@ -22945,9 +22945,9 @@
             "ticker": "3EUS.MI",
             "nome": "3x Short EUR/USD",
             "categoria": "FOREX",
-            "price": 16.362,
-            "kama_v": 15.568,
-            "kama_l": 16.019,
+            "price": 16.336,
+            "kama_v": 15.567,
+            "kama_l": 16.016,
             "status": "WAIT",
             "signal_date": "17/12/2026",
             "history": {
@@ -23131,7 +23131,7 @@
                     16.06,
                     16.6,
                     17.24,
-                    16.36
+                    16.34
                 ],
                 "kv": [
                     0.17,
@@ -25165,9 +25165,9 @@
             "ticker": "3EML.MI",
             "nome": "3x Long Em. Markets",
             "categoria": "INDICI LEVA",
-            "price": 94.66,
-            "kama_v": 115.893,
-            "kama_l": 98.49,
+            "price": 97.43,
+            "kama_v": 116.154,
+            "kama_l": 98.81,
             "status": "WAIT",
             "signal_date": "17/12/2026",
             "history": {
@@ -25351,7 +25351,7 @@
                     93.36,
                     87.31,
                     87.27,
-                    94.66
+                    97.43
                 ],
                 "kv": [
                     110.98,
@@ -25533,7 +25533,7 @@
                     120.08,
                     118.29,
                     116.72,
-                    115.89
+                    116.15
                 ],
                 "kl": [
                     110.43,
@@ -25715,7 +25715,7 @@
                     103.86,
                     101.02,
                     98.91,
-                    98.49
+                    98.81
                 ],
                 "dates": [
                     "09/04",
@@ -25905,9 +25905,9 @@
             "ticker": "3DES.MI",
             "nome": "3x Short DAX",
             "categoria": "INDICI LEVA",
-            "price": 16.836,
-            "kama_v": 16.162,
-            "kama_l": 16.23,
+            "price": 16.726,
+            "kama_v": 16.157,
+            "kama_l": 16.219,
             "status": "WAIT",
             "signal_date": "17/12/2026",
             "history": {
@@ -26091,7 +26091,7 @@
                     16.34,
                     16.81,
                     17.56,
-                    16.84
+                    16.73
                 ],
                 "kv": [
                     0.21,
@@ -26455,7 +26455,7 @@
                     15.9,
                     15.94,
                     16.19,
-                    16.23
+                    16.22
                 ],
                 "dates": [
                     "09/04",
@@ -26645,9 +26645,9 @@
             "ticker": "3DEL.MI",
             "nome": "3x Long DAX",
             "categoria": "INDICI LEVA",
-            "price": 24.295,
-            "kama_v": 28.494,
-            "kama_l": 25.605,
+            "price": 24.445,
+            "kama_v": 28.509,
+            "kama_l": 25.628,
             "status": "WAIT",
             "signal_date": "17/12/2026",
             "history": {
@@ -26831,7 +26831,7 @@
                     25.19,
                     24.47,
                     23.38,
-                    24.3
+                    24.44
                 ],
                 "kv": [
                     404.26,
@@ -27013,7 +27013,7 @@
                     29.03,
                     28.92,
                     28.63,
-                    28.49
+                    28.51
                 ],
                 "kl": [
                     409.38,
@@ -27195,7 +27195,7 @@
                     26.23,
                     26.15,
                     25.71,
-                    25.61
+                    25.63
                 ],
                 "dates": [
                     "09/04",
@@ -27385,9 +27385,9 @@
             "ticker": "LCOR.MI",
             "nome": "2x Long Corn",
             "categoria": "COMMODITIES",
-            "price": 0.723,
+            "price": 0.722,
             "kama_v": 0.789,
-            "kama_l": 0.742,
+            "kama_l": 0.741,
             "status": "WAIT",
             "signal_date": "17/12/2026",
             "history": {
@@ -28125,9 +28125,9 @@
             "ticker": "LCOP.MI",
             "nome": "2x Long Copper",
             "categoria": "COMMODITIES",
-            "price": 8.085,
-            "kama_v": 9.478,
-            "kama_l": 8.298,
+            "price": 8.106,
+            "kama_v": 9.48,
+            "kama_l": 8.3,
             "status": "WAIT",
             "signal_date": "17/12/2026",
             "history": {
@@ -28311,7 +28311,7 @@
                     7.71,
                     7.62,
                     7.61,
-                    8.09
+                    8.11
                 ],
                 "kv": [
                     8.76,
@@ -28865,9 +28865,9 @@
             "ticker": "LCFE.MI",
             "nome": "2x Long Coffee",
             "categoria": "COMMODITIES",
-            "price": 2.59,
-            "kama_v": 2.513,
-            "kama_l": 2.442,
+            "price": 2.54,
+            "kama_v": 2.512,
+            "kama_l": 2.436,
             "status": "BUY",
             "signal_date": "17/12/2026",
             "history": {
@@ -29051,7 +29051,7 @@
                     2.47,
                     2.47,
                     2.45,
-                    2.59
+                    2.54
                 ],
                 "kv": [
                     2.57,
@@ -29605,9 +29605,9 @@
             "ticker": "LCOC.MI",
             "nome": "2x Long Cocoa",
             "categoria": "COMMODITIES",
-            "price": 15.39,
-            "kama_v": 15.82,
-            "kama_l": 14.885,
+            "price": 15.514,
+            "kama_v": 15.821,
+            "kama_l": 14.887,
             "status": "WAIT",
             "signal_date": "17/12/2026",
             "history": {
@@ -29791,7 +29791,7 @@
                     15.03,
                     14.41,
                     14.47,
-                    15.39
+                    15.51
                 ],
                 "kv": [
                     7.5,
@@ -30155,7 +30155,7 @@
                     14.9,
                     14.9,
                     14.88,
-                    14.88
+                    14.89
                 ],
                 "dates": [
                     "09/04",
@@ -30345,9 +30345,9 @@
             "ticker": "3UBS.MI",
             "nome": "3x Short Brent",
             "categoria": "COMMODITIES",
-            "price": 101.5,
-            "kama_v": 103.839,
-            "kama_l": 99.501,
+            "price": 101.91,
+            "kama_v": 103.864,
+            "kama_l": 99.483,
             "status": "WAIT",
             "signal_date": "17/12/2026",
             "history": {
@@ -30531,7 +30531,7 @@
                     98.83,
                     98.83,
                     98.94,
-                    101.5
+                    101.91
                 ],
                 "kv": [
                     103.16,
@@ -30713,7 +30713,7 @@
                     105.21,
                     104.51,
                     103.92,
-                    103.84
+                    103.86
                 ],
                 "kl": [
                     102.91,
@@ -30895,7 +30895,7 @@
                     100.16,
                     99.57,
                     99.31,
-                    99.5
+                    99.48
                 ],
                 "dates": [
                     "09/04",
@@ -31825,9 +31825,9 @@
             "ticker": "3BRS.MI",
             "nome": "3x Short Brazil",
             "categoria": "INDICI LEVA",
-            "price": 7.797,
-            "kama_v": 7.86,
-            "kama_l": 8.113,
+            "price": 7.714,
+            "kama_v": 7.858,
+            "kama_l": 8.112,
             "status": "SELL",
             "signal_date": "17/12/2026",
             "history": {
@@ -32011,7 +32011,7 @@
                     8.8,
                     9.32,
                     8.63,
-                    7.8
+                    7.71
                 ],
                 "kv": [
                     0.04,
@@ -33305,9 +33305,9 @@
             "ticker": "LQQ.PA",
             "nome": "Nasdaq 2x Long",
             "categoria": "ETF LEVA",
-            "price": 8.342,
-            "kama_v": 8.838,
-            "kama_l": 8.243,
+            "price": 8.414,
+            "kama_v": 8.84,
+            "kama_l": 8.244,
             "status": "WAIT",
             "signal_date": "17/12/2026",
             "history": {
@@ -33491,7 +33491,7 @@
                     7.91,
                     7.68,
                     7.64,
-                    8.34
+                    8.41
                 ],
                 "kv": [
                     6.59,
@@ -34045,9 +34045,9 @@
             "ticker": "BTC-USD",
             "nome": "Bitcoin",
             "categoria": "CRYPTO",
-            "price": 45540.461,
-            "kama_v": 57122.345,
-            "kama_l": 48121.024,
+            "price": 46059.609,
+            "kama_v": 57161.414,
+            "kama_l": 48149.309,
             "status": "WAIT",
             "signal_date": "17/12/2026",
             "history": {
@@ -34231,7 +34231,7 @@
                     45696.64,
                     44234.39,
                     43988.54,
-                    45540.46
+                    46059.61
                 ],
                 "kv": [
                     62252.69,
@@ -34413,7 +34413,7 @@
                     57776.7,
                     57600.01,
                     57322.28,
-                    57122.34
+                    57161.41
                 ],
                 "kl": [
                     63170.27,
@@ -34595,7 +34595,7 @@
                     48384.01,
                     48331.46,
                     48182.97,
-                    48121.02
+                    48149.31
                 ],
                 "dates": [
                     "21/06",
@@ -34785,9 +34785,9 @@
             "ticker": "ETH-USD",
             "nome": "Ethereum",
             "categoria": "CRYPTO",
-            "price": 1467.74,
-            "kama_v": 1716.115,
-            "kama_l": 1466.429,
+            "price": 1488.8,
+            "kama_v": 1715.771,
+            "kama_l": 1466.804,
             "status": "WAIT",
             "signal_date": "17/12/2026",
             "history": {
@@ -34971,7 +34971,7 @@
                     1383.44,
                     1379.59,
                     1358.84,
-                    1467.74
+                    1488.8
                 ],
                 "kv": [
                     1651.95,
@@ -35153,7 +35153,7 @@
                     1733.59,
                     1727.83,
                     1719.19,
-                    1716.11
+                    1715.77
                 ],
                 "kl": [
                     1689.76,
@@ -35335,7 +35335,7 @@
                     1473.41,
                     1471.41,
                     1466.41,
-                    1466.43
+                    1466.8
                 ],
                 "dates": [
                     "21/06",
